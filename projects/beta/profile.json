@@ -1,0 +1,23 @@
+{
+    "name": "beta",
+    "default_version": "1.0.0",
+    "versions": {
+        "1.0.0": {
+            "source_directory": "beta-v1.0.0",
+            "default_action": "run",
+            "actions": [
+                {
+                    "name": "run",
+                    "type": "script",
+                    "module": "simterm"
+                },
+                {
+                    "name": "help",
+                    "type": "callable",
+                    "module": "simterm",
+                    "call": "show_help"
+                }
+            ]
+        }
+    }
+}

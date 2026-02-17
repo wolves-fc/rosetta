@@ -1,0 +1,62 @@
+{
+    "name": "alpha",
+    "default_version": "1.1.0",
+    "versions": {
+        "1.0.0": {
+            "source_directory": "alpha-v1.0.0",
+            "default_action": "app",
+            "actions": [
+                {
+                    "name": "app",
+                    "type": "script",
+                    "module": "app"
+                },
+                {
+                    "name": "echo",
+                    "type": "callable",
+                    "module": "app",
+                    "call": "echo"
+                },
+                {
+                    "name": "add",
+                    "type": "callable",
+                    "module": "app",
+                    "call": "add"
+                }
+            ]
+        },
+        "1.1.0": {
+            "source_directory": "alpha-v1.1.0",
+            "default_action": "app",
+            "actions": [
+                {
+                    "name": "app",
+                    "type": "script",
+                    "module": "app"
+                },
+                {
+                    "name": "echo",
+                    "type": "callable",
+                    "module": "app",
+                    "call": "echo"
+                },
+                {
+                    "name": "add",
+                    "type": "callable",
+                    "module": "app",
+                    "call": "add"
+                },
+                {
+                    "name": "upper",
+                    "type": "callable",
+                    "module": "app",
+                    "call": "upper"
+                }
+            ],
+            "import_directories": ["utils2"],
+            "links": {
+                "bin/echo": "bin2/echo"
+            }
+        }
+    }
+}
